@@ -242,7 +242,7 @@
       <h2>Contact</h2>
       <p class="lead">Send a message. I'd be glad to hear from you.</p>
 
-      <form class="contact-form" id="contact-form">
+      <form class="contact-form" id="contact-form" action="https://formspree.io/f/mppdvadr" method="POST">
         <div>
           <label for="name">Your name</label>
           <input id="name" name="name" type="text" required autocomplete="name" />
@@ -335,13 +335,9 @@
     });
   });
 
-  // ---- Contact form (demo only: no data is sent) ----
-  document.getElementById("contact-form").addEventListener("submit", e => {
-    e.preventDefault();
-    document.getElementById("form-note").textContent =
-      "Thanks! This demo form doesn't send messages yet. Connect it to a form service before publishing.";
-    e.target.reset();
-  });
+  // ---- Contact form: sends through Formspree (see the form's action link) ----
+  // Formspree sends the message to the email address on your Formspree account.
+
 </script>
 </body>
 </html>
